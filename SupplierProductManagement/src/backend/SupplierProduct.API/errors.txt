@@ -1,0 +1,8 @@
+﻿C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\DependencyInjection.cs(2,28): error CS0234: 'Configuration' t├╝r veya ad alan─▒ ad─▒ 'Microsoft.Extensions' ad alan─▒nda yok (bir derleme ba┼şvurunuz mu eksik?) [C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\SupplierProduct.Infrastructure.csproj]
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\DependencyInjection.cs(13,43): error CS0246: 'IConfiguration' t├╝r├╝ veya ad alan─▒ ad─▒ bulunamad─▒ (bir using y├Ânergeniz veya derleme ba┼şvurunuz mu eksik?) [C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\SupplierProduct.Infrastructure.csproj]
+
+Olu┼şturma BA┼ŞARISIZ OLDU.
+    2 Uyar─▒
+    2 Hata
+
+Ge├ğen S├╝re 00:00:01.41

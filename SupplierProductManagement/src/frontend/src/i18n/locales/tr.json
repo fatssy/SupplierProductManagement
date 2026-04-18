@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "products": "Ürünler",
+    "suppliers": "Tedarikçiler"
+  },
+  "common": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "sort": "Sırala",
+    "loading": "Yükleniyor...",
+    "noData": "Kayıt bulunamadı.",
+    "confirm": "Onayla",
+    "close": "Kapat",
+    "upload": "Yükle",
+    "import": "İçe Aktar",
+    "validate": "Doğrula",
+    "details": "Detaylar",
+    "actions": "İşlemler",
+    "yes": "Evet",
+    "no": "Hayır",
+    "of": "/",
+    "page": "Sayfa",
+    "rows": "satır"
+  },
+  "unsavedChanges": {
+    "title": "Kaydedilmemiş Değişiklikler",
+    "message": "Kaydedilmemiş değişiklikleriniz var. Bu sayfadan ayrılmak istediğinizden emin misiniz?",
+    "leave": "Ayrıl",
+    "stay": "Kal"
+  },
+  "home": {
+    "title": "Kontrol Paneli",
+    "subtitle": "Ürün ve Tedarikçi Yönetim Sistemi",
+    "recentProducts": "Son Ürünler",
+    "recentSuppliers": "Son Tedarikçiler",
+    "viewAll": "Tümünü Gör",
+    "totalProducts": "Toplam Ürün",
+    "totalSuppliers": "Toplam Tedarikçi"
+  },
+  "products": {
+    "title": "Ürünler",
+    "new": "Yeni Ürün",
+    "name": "Ad",
+    "description": "Açıklama",
+    "price": "Fiyat",
+    "stock": "Stok",
+    "category": "Kategori",
+    "supplier": "Tedarikçi",
+    "createdAt": "Oluşturma Tarihi",
+    "deleteConfirm": "Bu ürünü silmek istediğinizden emin misiniz?",
+    "csvUpload": "CSV Yükle",
+    "csvTemplate": "Şablon İndir"
+  },
+  "suppliers": {
+    "title": "Tedarikçiler",
+    "new": "Yeni Tedarikçi",
+    "name": "Ad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "address": "Adres",
+    "productCount": "Ürünler",
+    "createdAt": "Oluşturma Tarihi",
+    "deleteConfirm": "Bu tedarikçiyi silmek istediğinizden emin misiniz?",
+    "csvUpload": "CSV Yükle",
+    "csvTemplate": "Şablon İndir"
+  },
+  "csv": {
+    "title": "CSV İçe Aktarma",
+    "dropzone": "CSV dosyasını buraya bırakın veya göz atmak için tıklayın",
+    "validating": "Doğrulanıyor...",
+    "importing": "İçe aktarılıyor...",
+    "validationPassed": "Doğrulama başarılı! {{count}} kayıt içe aktarılmaya hazır.",
+    "validationFailed": "Doğrulama başarısız. Lütfen aşağıdaki hataları düzeltin.",
+    "importSuccess": "{{count}} kayıt başarıyla içe aktarıldı.",
+    "row": "Satır",
+    "column": "Sütun",
+    "error": "Hata"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur.",
+    "email": "Lütfen geçerli bir e-posta adresi girin.",
+    "minPrice": "Fiyat 0 veya daha büyük olmalıdır.",
+    "minStock": "Stok 0 veya daha büyük olmalıdır."
+  },
+  "filter": {
+    "logic": "Filtre Mantığı",
+    "and": "VE (tümü eşleşmeli)",
+    "or": "VEYA (herhangi biri eşleşebilir)",
+    "addFilter": "Filtre Ekle",
+    "removeFilter": "Filtreyi Kaldır",
+    "apply": "Filtreleri Uygula",
+    "clear": "Filtreleri Temizle"
+  }
+}

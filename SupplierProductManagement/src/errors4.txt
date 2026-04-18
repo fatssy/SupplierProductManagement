@@ -1,0 +1,7 @@
+﻿C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\DependencyInjection.cs(16,21): error CS1061: 'DbContextOptionsBuilder' bir 'UseSqlite' tan─▒m─▒ i├ğermiyor ve 'DbContextOptionsBuilder' t├╝r├╝nde bir ilk ba─ş─▒ms─▒z de─şi┼şken kabul eden hi├ğbir eri┼şilebilir 'UseSqlite' geni┼şletme y├Ântemi bulunamad─▒ (bir kullanma y├Ânergeniz veya derleme ba┼şvurunuz eksik olabilir mi?) [C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Infrastructure\SupplierProduct.Infrastructure.csproj]
+
+Olu┼şturma BA┼ŞARISIZ OLDU.
+    2 Uyar─▒
+    1 Hata
+
+Ge├ğen S├╝re 00:00:02.20

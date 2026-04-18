@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "TxwtR1XxrnQ=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\05392\\Downloads\\SupplierProductManagement\\SupplierProductManagement\\src\\backend\\SupplierProduct.Application\\SupplierProduct.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\05392\\.nuget\\packages\\fluentvalidation\\11.11.0\\fluentvalidation.11.11.0.nupkg.sha512",
+    "C:\\Users\\05392\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.11.0\\fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
+    "C:\\Users\\05392\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\05392\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\05392\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

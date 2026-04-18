@@ -1,0 +1,11 @@
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\bin\Debug\net8.0\SupplierProduct.Domain.deps.json
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\bin\Debug\net8.0\SupplierProduct.Domain.dll
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\bin\Debug\net8.0\SupplierProduct.Domain.pdb
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.AssemblyInfoInputs.cache
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.AssemblyInfo.cs
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.csproj.CoreCompileInputs.cache
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.dll
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\refint\SupplierProduct.Domain.dll
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\SupplierProduct.Domain.pdb
+C:\Users\05392\Downloads\SupplierProductManagement\SupplierProductManagement\src\backend\SupplierProduct.Domain\obj\Debug\net8.0\ref\SupplierProduct.Domain.dll

@@ -1,0 +1,4 @@
+name,description,price,stock,category,supplierId
+,Missing name error,12.00,10,,
+Negative Price Product,Desc,-5.00,10,,
+String Stock,Desc,100.00,not_a_number,,
